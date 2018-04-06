@@ -1,0 +1,1 @@
+Pamola is an open source project under a copyleft license, before using this library for commercial purposes, ask for a permission to the author.
