@@ -3,4 +3,5 @@
    - ### Connections
  - ## [Extender](https://github.com/JeanLColombo/Pamola/wiki/extender)
  - ## [Learner](https://github.com/JeanLColombo/Pamola/wiki/learner)
+   - ### Connections
  
