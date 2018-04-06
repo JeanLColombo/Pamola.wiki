@@ -4,4 +4,4 @@
  - ## [Extender](https://github.com/JeanLColombo/Pamola/wiki/Extender)
  - ## [Learner](https://github.com/JeanLColombo/Pamola/wiki/Learner)
    - ### [Connections](https://github.com/JeanLColombo/Pamola/wiki/Learner-Connections)
- 
+   - ### [Graph](https://github.com/JeanLColombo/Pamola/wiki/Learner-Graph)
