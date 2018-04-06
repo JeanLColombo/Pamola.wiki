@@ -1,3 +1,3 @@
-#Pamola
-##Folk
-Section for folk
+# Pamola
+## Folk
+Section for folks
